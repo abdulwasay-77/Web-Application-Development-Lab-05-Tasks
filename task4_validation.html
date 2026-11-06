@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Task 4</title>
+
+    <link rel="stylesheet" href="bootstrap/css/bootstrap.min.css">
+</head>
+<body>
+    <div class="container mt-3">
+        <h1 class="mb-4">Form Validation Demo</h1>
+
+        <p class="text-body-secondary">
+            Adding class="was-validated" to a form makes Bootstrap show a green border and
+            valid-feedback text for filled required fields, and a red border with
+            invalid-feedback text for empty ones.
+        </p>
+
+        <form class="was-validated" novalidate>
+            <div class="mb-3">
+                <label for="vname" class="form-label">Full Name</label>
+                <input type="text" class="form-control" id="vname" name="full_name"
+                    value="Ayesha Khan" required>
+                <div class="valid-feedback">Looks good!</div>
+                <div class="invalid-feedback">Please enter your name.</div>
+            </div>
+
+            <div class="mb-3">
+                <label for="vemail" class="form-label">Email</label>
+                <input type="email" class="form-control" id="vemail" name="email" required>
+                <div class="valid-feedback">Looks good!</div>
+                <div class="invalid-feedback">Enter a valid email address.</div>
+            </div>
+
+            <div class="mb-3">
+                <label for="vcourse" class="form-label">Course</label>
+                <select class="form-select" id="vcourse" name="course" required>
+                    <option value="">Choose...</option>
+                    <option value="web" selected>Web Application Development</option>
+                    <option value="db">Database Systems</option>
+                    <option value="ai">Artificial Intelligence</option>
+                    <option value="net">Computer Networks</option>
+                </select>
+                <div class="valid-feedback">Great choice!</div>
+                <div class="invalid-feedback">Please choose a course.</div>
+            </div>
+
+            <div class="mb-3">
+                <label for="vroll" class="form-label">Roll Number</label>
+                <input type="text" class="form-control" id="vroll" name="roll" required>
+                <div class="valid-feedback">Looks good!</div>
+                <div class="invalid-feedback">Required.</div>
+            </div>
+
+            <div class="form-check mb-3">
+                <input class="form-check-input" type="checkbox" id="vagree" name="agree"
+                    value="yes" checked required>
+                <label class="form-check-label" for="vagree">I agree to the terms.</label>
+                <div class="valid-feedback">Thank you!</div>
+                <div class="invalid-feedback">You must agree before submitting.</div>
+            </div>
+
+            <button type="submit" class="btn btn-primary">Submit</button>
+        </form>
+    </div>
+
+    <script src="bootstrap/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

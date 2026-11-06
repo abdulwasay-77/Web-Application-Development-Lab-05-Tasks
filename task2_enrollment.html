@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Task 2</title>
+
+    <link rel="stylesheet" href="bootstrap/css/bootstrap.min.css">
+</head>
+
+<body>
+    <div class="container mt-3">
+        <h1 class="mb-4">Course Enrollment Form</h1>
+
+        <form class="row g-3">
+            <div class="col-md-6">
+                <label for="fname" class="form-label">First Name</label>
+                <input type="text" class="form-control" id="fname" name="first_name" required>
+            </div>
+            <div class="col-md-6">
+                <label for="lname" class="form-label">Last Name</label>
+                <input type="text" class="form-control" id="lname" name="last_name" required>
+            </div>
+
+            <div class="col-md-8">
+                <label for="email" class="form-label">Email</label>
+                <input type="email" class="form-control" id="email" name="email" required>
+            </div>
+            <div class="col-md-4">
+                <label for="year" class="form-label">Year</label>
+                <select class="form-select" id="year" name="year" required>
+                    <option value="">Choose</option>
+                    <option value="1">Year 1</option>
+                    <option value="2">Year 2</option>
+                    <option value="3">Year 3</option>
+                    <option value="4">Year 4</option>
+                </select>
+            </div>
+
+            <div class="col-12">
+                <label for="course" class="form-label">Course</label>
+                <input type="text" class="form-control" id="course" name="course" list="course-list"
+                    placeholder="Type Course Name" required>
+                <datalist id="course-list">
+                    <option value="Web Application Development">
+                    <option value="Database Systems">
+                    <option value="Artificial Intelligence">
+                    <option value="Computer Networks">
+                </datalist>
+            </div>
+
+            <div class="col-md-6">
+                <label for="roll" class="form-label">Roll Number (read-only)</label>
+                <input type="text" class="form-control" id="roll" name="roll" value="FA24-BCS-112" readonly>
+            </div>
+            <div class="col-md-6">
+                <label for="fee" class="form-label">Fee Code</label>
+                <input type="text" class="form-control form-control-sm" id="fee" name="fee_code"
+                    placeholder="e.g. F2026-A">
+            </div>
+
+            <div class="col-12">
+                <button type="submit" class="btn btn-primary me-2">Submit</button>
+                <input type="reset" class="btn btn-outline-secondary" value="Clear">
+            </div>
+        </form>
+    </div>
+
+    <script src="bootstrap/js/bootstrap.bundle.min.js"></script>
+</body>
+
+</html>
